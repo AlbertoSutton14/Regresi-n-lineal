@@ -5,3 +5,5 @@ El Github numero 2 trata sobre una regresión lineal multivariable con 20,000 si
 EL Github numero 3 trata sobre una regresión lineal simple.
 
 EL protyecto final econometria trata sobre una regresión lineal multivariable en la que respondemos la pregunta de si los minutos jugados realmente se relacionan con los puntos anotados. Usamos las siguientes variables: minutos jugados, asistencias, bloqueos, robos, perdidad, rebotes defensivos, rebotes ofensivos, win rate y fouls personales.
+
+La tarea final se trata de una combinación de ejercicios incluyendo la mayoria de Regresión lineal
